@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d18a"/>
+      <stop offset="50%" stop-color="#c49a52"/>
+      <stop offset="100%" stop-color="#8f602b"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Llama -->
+    <path d="M250 55 C220 95 238 113 250 128
+             C265 105 284 92 267 55
+             C304 96 303 128 250 151
+             C197 128 196 96 250 55Z"
+          stroke-width="5"/>
+
+    <!-- Monograma C -->
+    <path d="M245 185
+             C215 155 162 157 132 188
+             C91 231 101 312 151 339
+             C185 358 218 349 244 328"
+          stroke-width="10"/>
+
+    <!-- Monograma B -->
+    <path d="M251 177 L251 346
+             M251 181 C323 151 379 180 375 220
+             C372 250 343 260 251 260
+             M251 260 C349 241 395 278 379 318
+             C365 355 307 360 251 346"
+          stroke-width="10"/>
+
+    <!-- Detalle central -->
+    <path d="M204 270 L296 270" stroke-width="3" opacity=".7"/>
+
+  </g>
+
+  <text x="250" y="410"
+        text-anchor="middle"
+        fill="url(#gold)"
+        font-family="Georgia, serif"
+        font-size="42"
+        letter-spacing="9">
+    CASA BRAVA
+  </text>
+
+  <path d="M115 435 H385" stroke="#c49a52" stroke-width="1"/>
+</svg>
